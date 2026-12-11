@@ -1474,22 +1474,13 @@ function createExpense(db, input, user) {
 }
 
 const MUSE_YANGON_CARGO_GROUPS = [
-  {
-    batches: ["B001", "B002", "B003"],
-    fee: 111000
-  },
-  {
-    batches: ["B004"],
-    fee: 438200
-  },
-  {
-    batches: ["B005", "B006"],
-    fee: 304200
-  },
-  {
-    batches: ["B007"],
-    fee: 65300
-  }
+  { batches: ["B001", "B002", "B003"], fee: 111000 },
+  { batches: ["B004"], fee: 438200 },
+  { batches: ["B005", "B006"], fee: 304200 },
+  { batches: ["B007"], fee: 65300 },
+  { batches: ["B008", "B009"], fee: 396500 },
+  { batches: ["B010"], fee: 71500 },
+  { batches: ["B011"], fee: 114400 }
 ];
 
 function getMuseYangonGroupFee(batchId) {
