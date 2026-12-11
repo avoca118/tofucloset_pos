@@ -1727,10 +1727,10 @@ function computeReports(db, options = {}) {
   const grossSales = orders.reduce((sum, order) => sum + order.subtotal + order.deliveryFee, 0);
   const discounts = orders.reduce((sum, order) => sum + order.discount, 0);
   const orderRevenue = orders.reduce((sum, order) => sum + order.total, 0);
-  const allActiveOrderIds = new Set(allActive.map((order) => order.id));
-  const paidAmount = db.payments
-    .filter((payment) => allActiveOrderIds.has(payment.orderId))
-    .reduce((sum, payment) => sum + payment.amount, 0);
+  const paidAmount = payments.reduce(
+    (sum, payment) => sum + Number(payment.amount || 0),
+    0
+  );
   const refundAmount = refunds.reduce((sum, refund) => sum + refund.amount, 0);
     const remainingBalance = orders
       .filter((order) => {
@@ -1746,7 +1746,10 @@ function computeReports(db, options = {}) {
     })
     .reduce((sum, order) => sum + Math.max(toInt(order.balance), 0), 0);
   const productCost = orders.reduce((sum, order) => sum + order.productCost, 0);
-  const cargoCost = allActive.reduce((sum, order) => sum + order.cargoCost, 0);
+  const cargoCost = orders.reduce(
+    (sum, order) => sum + order.cargoCost,
+    0
+  );
   const shopDeliveryCost = orders.reduce((sum, order) => sum + toInt(order.shopDeliveryCost), 0);
   const expenseTotal = expenses.reduce((sum, expense) => sum + expense.amount, 0);
   const netSales = Math.max(orderRevenue - refundAmount, 0);

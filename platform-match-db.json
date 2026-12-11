@@ -1,0 +1,1282 @@
+[
+  {
+    "id": "ord_2b0d36f0-6dff-4333-833c-fcce3a3703c2",
+    "order_number": "ORD-0009",
+    "order_date": "2026-04-05T17:30:00.000Z",
+    "total": "31000.00",
+    "platform": null,
+    "customer_name": "Nay Chan",
+    "customer_phone": "95054605",
+    "customer_address": "အမှတ်၈၅၊ အောင်သပြေလမ်း၊၄၉ ရက်ကွက် ၊မြောက်ဒဂုံ ။"
+  },
+  {
+    "id": "ord_248e7a45-7249-43da-af46-825af0d0fb14",
+    "order_number": "ORD-0001",
+    "order_date": "2026-06-25T17:30:00.000Z",
+    "total": "50000.00",
+    "platform": null,
+    "customer_name": "Ar Buu",
+    "customer_phone": "9456581815, 09786639511",
+    "customer_address": "အိမ်နံပါတ် 258 (က) အင်းစိန်မြို့သစ် ဂရပ်ကွက် ပိတောက်လမ်း"
+  },
+  {
+    "id": "ord_1ebc4b66-1e37-45b5-aa45-4bf90ce4c9d1",
+    "order_number": "ORD-0002",
+    "order_date": "2026-06-25T17:30:00.000Z",
+    "total": "52000.00",
+    "platform": null,
+    "customer_name": "Yin Phyu",
+    "customer_phone": "NO-PHONE-2",
+    "customer_address": "My Home"
+  },
+  {
+    "id": "ord_c16fb756-b0e3-4a07-82b8-9a6697b66d7b",
+    "order_number": "ORD-0003",
+    "order_date": "2026-06-25T17:30:00.000Z",
+    "total": "16000.00",
+    "platform": null,
+    "customer_name": "Sanira",
+    "customer_phone": "09 250 852 959",
+    "customer_address": "အမှတ်၃၅၊၁၄၁လမ်း၊ တာမွေ မြို့နယ်၊ ၄လွှာ"
+  },
+  {
+    "id": "ord_e3b040ac-5041-4d06-9704-3e5987d5744a",
+    "order_number": "ORD-0004",
+    "order_date": "2026-06-26T17:30:00.000Z",
+    "total": "15000.00",
+    "platform": null,
+    "customer_name": "Nyan Lin Htet",
+    "customer_phone": "9699676497",
+    "customer_address": "ကညွတ်ကွင်းမြို့ စျေးမြောက်ငါးလမ်း ခန့်ချောမ"
+  },
+  {
+    "id": "ord_5e41197f-0687-47da-9112-4c85a1563f4c",
+    "order_number": "ORD-0005",
+    "order_date": "2026-06-26T17:30:00.000Z",
+    "total": "23000.00",
+    "platform": null,
+    "customer_name": "hinn hinn",
+    "customer_phone": "09 - 943096501",
+    "customer_address": "No.114,Dana Theikdi Street,8 Ward, Mayangone Tsp, Yangon"
+  },
+  {
+    "id": "ord_037257d0-9a1d-4d62-8c54-3a500e3850d6",
+    "order_number": "ORD-0006",
+    "order_date": "2026-06-27T17:30:00.000Z",
+    "total": "40000.00",
+    "platform": null,
+    "customer_name": "Thin Thant",
+    "customer_phone": "9898917173",
+    "customer_address": "38 လမ်း 81 B ထောင့် ပေါ်ပေါ်ဖက်ထုပ်အနောက်ကပ်ရက် ခဲရောင်တိုက် / မန္တလေး"
+  },
+  {
+    "id": "ord_ff2053fa-930a-4993-8845-0a562eacac95",
+    "order_number": "ORD-0007",
+    "order_date": "2026-06-29T17:30:00.000Z",
+    "total": "57000.00",
+    "platform": null,
+    "customer_name": "Min Thiha Tun",
+    "customer_phone": "NO-PHONE-7",
+    "customer_address": "My Home"
+  },
+  {
+    "id": "ord_a046e72a-57ae-4e4b-ba8c-13bbf57256bd",
+    "order_number": "ORD-0008",
+    "order_date": "2026-06-29T17:30:00.000Z",
+    "total": "41000.00",
+    "platform": null,
+    "customer_name": "Womnera",
+    "customer_phone": "9969070537",
+    "customer_address": "ဧရာဝတီတိုင်းဇလွန်မြို့မဗေဒါပင်ရင်းပဲကြီးလှော်ဆိုင်"
+  },
+  {
+    "id": "ord_d1df351e-d47c-4c30-a28c-4e3ed4307397",
+    "order_number": "ORD-0012",
+    "order_date": "2026-07-11T17:30:00.000Z",
+    "total": "54000.00",
+    "platform": null,
+    "customer_name": "H",
+    "customer_phone": "09-944085083",
+    "customer_address": "Kyi Shinn Khant\nသန်လျင်၊ဗိုလ်ချုပ်ရွာ၊ရေတပ်ပတ်လမ်း"
+  },
+  {
+    "id": "ord_4a9dc7e5-7799-4595-b40e-f2f70ae0979b",
+    "order_number": "ORD-0013",
+    "order_date": "2026-07-12T17:30:00.000Z",
+    "total": "54000.00",
+    "platform": null,
+    "customer_name": "Henry, The Healer",
+    "customer_phone": "9773444156",
+    "customer_address": "Thaw Linn Htet\nသမားဂုဏ်‌ရည်ဆောင်၊ မင်းကျောင်းလမ်း၊ ဒဂုံမြို့နယ် ရန်ကုန်။\n"
+  },
+  {
+    "id": "ord_7b1d76a0-0225-4b4d-b2c0-caa193971c88",
+    "order_number": "ORD-0014",
+    "order_date": "2026-07-12T17:30:00.000Z",
+    "total": "51000.00",
+    "platform": null,
+    "customer_name": "marcus",
+    "customer_phone": "9955754066",
+    "customer_address": "Ye zayar khant မြောက်ဥက္ကလာပ ရွှေပေါက်ကံ ၁၀ ရပ်ကွက် အနော်ရထာလမ်း champion "
+  },
+  {
+    "id": "ord_4ac51491-024f-4a2d-8a5c-2fa99640368e",
+    "order_number": "ORD-0015",
+    "order_date": "2026-07-13T17:30:00.000Z",
+    "total": "79000.00",
+    "platform": null,
+    "customer_name": "?",
+    "customer_phone": "9989456325",
+    "customer_address": "Mya thin Chal hlaing that yar 3ထိပ်မှတ်တိုင်အနီး ဗိုလ်အောင်ကျော်လမ်း"
+  },
+  {
+    "id": "ord_e0c4f3a4-d8a8-429e-8712-2225e7ad42d4",
+    "order_number": "ORD-0016",
+    "order_date": "2026-07-13T17:30:00.000Z",
+    "total": "79000.00",
+    "platform": null,
+    "customer_name": "Min Thant",
+    "customer_phone": "9445755115",
+    "customer_address": "Mdy 76/1လမ်း"
+  },
+  {
+    "id": "ord_895e984c-3f7e-412d-b049-6e7f0d98c29d",
+    "order_number": "ORD-0017",
+    "order_date": "2026-07-13T17:30:00.000Z",
+    "total": "30000.00",
+    "platform": null,
+    "customer_name": "van_dt",
+    "customer_phone": "9788311094",
+    "customer_address": "591, 34ward Ingyin Street North Dagon"
+  },
+  {
+    "id": "ord_1868f5c5-a9f0-4bb2-98f1-8aa1bc66c1c2",
+    "order_number": "ORD-0018",
+    "order_date": "2026-07-13T17:30:00.000Z",
+    "total": "58000.00",
+    "platform": null,
+    "customer_name": "Htut Shine",
+    "customer_phone": "9693530241",
+    "customer_address": "Htut Aung Shine\nမင်္ဂလာတောင်ညွန့် ကန်ရိပ်သာ Condo စက်ရုံလမ်းဘေး ကန်ရိပ်သာလမ်း မီးပွင့်ထောင့်ကCondo အညို"
+  },
+  {
+    "id": "ord_2ab94fbc-97a4-48e6-ad2a-167025f943f1",
+    "order_number": "ORD-0019",
+    "order_date": "2026-07-13T17:30:00.000Z",
+    "total": "139000.00",
+    "platform": null,
+    "customer_name": "jojo",
+    "customer_phone": "09420209203\n09973213815",
+    "customer_address": "တောင်ဒဂုံ ၂၆ ရပ်ကွက် မိုးစန္ဒာလေးလမ်း အမှတ် ၆၆၇"
+  },
+  {
+    "id": "ord_8a4ebe7f-914a-4fcc-9e2f-e90542c1d193",
+    "order_number": "ORD-0020",
+    "order_date": "2026-07-13T17:30:00.000Z",
+    "total": "58000.00",
+    "platform": null,
+    "customer_name": "Rein",
+    "customer_phone": "9454500051",
+    "customer_address": "Yangon သင်ကန်းကျွန်းမြို့နယ် သုဝဏဘောလုံးကွင်းအတွင်း "
+  },
+  {
+    "id": "ord_734ec19d-a8ea-4e2d-90c5-b74e2b5bf716",
+    "order_number": "ORD-0021",
+    "order_date": "2026-07-13T17:30:00.000Z",
+    "total": "54000.00",
+    "platform": null,
+    "customer_name": "R",
+    "customer_phone": "9769306255",
+    "customer_address": "5/134ဗိုလ်မှူးဖိုးကွန်းလမ်း တောင်ငူမြို့ 9mobile ရှေ့ name- ArKarkoko"
+  },
+  {
+    "id": "ord_4caf5ded-a840-405e-8dc8-019ff5167c56",
+    "order_number": "ORD-0022",
+    "order_date": "2026-07-13T17:30:00.000Z",
+    "total": "25000.00",
+    "platform": null,
+    "customer_name": "shinforwin",
+    "customer_phone": "9784630427",
+    "customer_address": "25 56/57"
+  },
+  {
+    "id": "ord_dfc7d3f5-831e-4d66-bc94-581609004fe4",
+    "order_number": "ORD-0023",
+    "order_date": "2026-07-13T17:30:00.000Z",
+    "total": "58000.00",
+    "platform": null,
+    "customer_name": "Htut Hlaine Aung",
+    "customer_phone": "9973381578",
+    "customer_address": "တာမွေ အရှေ့မြင်းပြိုင်ကွင်းလမ်း ကျိုက်က္ကစံအိမ်ယာ တိုက်C ကျောင်းရှေ့မှတ်တိုင်နား"
+  },
+  {
+    "id": "ord_436806ee-9579-4d16-98e2-1f225ef631ac",
+    "order_number": "ORD-0024",
+    "order_date": "2026-07-13T17:30:00.000Z",
+    "total": "54000.00",
+    "platform": null,
+    "customer_name": "Patrick",
+    "customer_phone": "9776795287",
+    "customer_address": "Snow garden (Gate 2) 2D 5/6\nThingangyun Township, Yangon"
+  },
+  {
+    "id": "ord_8cb336b2-7b26-4300-91ee-439ed02a7e23",
+    "order_number": "ORD-0025",
+    "order_date": "2026-07-13T17:30:00.000Z",
+    "total": "25000.00",
+    "platform": null,
+    "customer_name": "joy_joye",
+    "customer_phone": "9753930080",
+    "customer_address": "Aung Zin Hein\nအောင်ပန်းမြို့ ရွာငံစုရပ်ကွက်"
+  },
+  {
+    "id": "ord_9b9cdca1-89b0-4bb9-b812-63f127e6e334",
+    "order_number": "ORD-0026",
+    "order_date": "2026-07-14T17:30:00.000Z",
+    "total": "48000.00",
+    "platform": null,
+    "customer_name": "Thragg",
+    "customer_phone": "9983525521",
+    "customer_address": "နေပြည်တော် ဇမ္ဗူသီရိမြို့နယ် ပညာသိတ္ထိရပ်ကွက် အမှတ်၅ရဲစခန်း"
+  },
+  {
+    "id": "ord_8fe2be40-a2d0-4c71-824c-cdaa45381fc0",
+    "order_number": "ORD-0027",
+    "order_date": "2026-07-14T17:30:00.000Z",
+    "total": "23000.00",
+    "platform": null,
+    "customer_name": "🐑",
+    "customer_phone": "9951294993",
+    "customer_address": "aung phone thant\n၇ကွက် ပြင်ဦးလွင်"
+  },
+  {
+    "id": "ord_f7c76e22-ab04-47fe-8c36-af53b13c37ec",
+    "order_number": "ORD-0028",
+    "order_date": "2026-07-14T17:30:00.000Z",
+    "total": "54000.00",
+    "platform": null,
+    "customer_name": "Szayelqty",
+    "customer_phone": "9756783116",
+    "customer_address": "မြင့်မြတ်မောင်\nအမှတ်(၂၁)၊ ပဏ္ဍိတလမ်းသွယ်၊ ပန်းခြံကျောင်းလမ်း၊ လှိုင်မြို့နယ်၊ ရန်ကုန်။"
+  },
+  {
+    "id": "ord_0c59b517-5df4-4462-ae79-e9fbe520a5f0",
+    "order_number": "ORD-0029",
+    "order_date": "2026-07-14T17:30:00.000Z",
+    "total": "29000.00",
+    "platform": null,
+    "customer_name": "Vita's Gf 🌻",
+    "customer_phone": "9777714335",
+    "customer_address": "သုတ\n455, သီရိ၂လမ်း, မြဝတီရပ်ကွက်, ဟသ်ာတ"
+  },
+  {
+    "id": "ord_aad16eb1-394a-4538-b441-ff50dce07045",
+    "order_number": "ORD-0030",
+    "order_date": "2026-07-14T17:30:00.000Z",
+    "total": "29000.00",
+    "platform": null,
+    "customer_name": "lynthukha",
+    "customer_phone": "9786918706",
+    "customer_address": "382(B) Malar Myaing St. 16/3 quarter Thingangyun tsp"
+  },
+  {
+    "id": "ord_7e1a2f1d-1185-4aee-a57a-fe99eca22906",
+    "order_number": "ORD-0031",
+    "order_date": "2026-07-15T17:30:00.000Z",
+    "total": "58000.00",
+    "platform": null,
+    "customer_name": "Ingyin Hmawe",
+    "customer_phone": "9780015637",
+    "customer_address": "ရိပ်သာရပ်ကွက် ရိပ်သာ ၁လမ်း လှည်းကူးမြို့နယ် ရန်ကုန်မြို့"
+  },
+  {
+    "id": "ord_a430833e-8627-4f85-bfd9-ce76d8b156ca",
+    "order_number": "ORD-0032",
+    "order_date": "2026-07-15T17:30:00.000Z",
+    "total": "54000.00",
+    "platform": null,
+    "customer_name": "Zwel Marn Htet",
+    "customer_phone": "9771429715",
+    "customer_address": "ပြည်မြို့ မြို့သစ် လေးလမ်း"
+  },
+  {
+    "id": "ord_ee9d69f5-7be9-4c25-8d33-38058dea9d23",
+    "order_number": "ORD-0033",
+    "order_date": "2026-07-15T17:30:00.000Z",
+    "total": "83000.00",
+    "platform": null,
+    "customer_name": "Nay Lin Htun",
+    "customer_phone": "9779697034",
+    "customer_address": "မန်းလေးနည်းပညာတက္ကသိုလ် (ရန်ကင်းတောင်ဘက်)"
+  },
+  {
+    "id": "ord_df0876eb-0254-476e-a059-45670e931a6f",
+    "order_number": "ORD-0034",
+    "order_date": "2026-07-15T17:30:00.000Z",
+    "total": "55000.00",
+    "platform": null,
+    "customer_name": "mkwithk",
+    "customer_phone": "9402030282",
+    "customer_address": "တိုးချဲ့ကမ်းနားလမ်း ZABU KYAW HOTEL,Mawlamyine"
+  },
+  {
+    "id": "ord_845c408a-f13c-461f-99db-a38da5488cf6",
+    "order_number": "ORD-0035",
+    "order_date": "2026-07-15T17:30:00.000Z",
+    "total": "30000.00",
+    "platform": null,
+    "customer_name": "tthetree",
+    "customer_phone": "9795421131",
+    "customer_address": "117 48ဒေါင့် MDY"
+  },
+  {
+    "id": "ord_ea88f62b-8c09-49f4-94b4-1b4d1e04f8a5",
+    "order_number": "ORD-0036",
+    "order_date": "2026-07-16T17:30:00.000Z",
+    "total": "27000.00",
+    "platform": null,
+    "customer_name": "KaungThantHein",
+    "customer_phone": "9699306513",
+    "customer_address": "KaungThantHein\nရှမ်းပြည်နယ် တောင်ကြီးမြို့နယ် အေးသာယာမြို့ ရပ်ကွက်၁၀ ရေအိုးစင်လမ်း"
+  },
+  {
+    "id": "ord_0e65e519-7a91-4b12-9ef5-24023c680167",
+    "order_number": "ORD-0037",
+    "order_date": "2026-07-17T17:30:00.000Z",
+    "total": "29000.00",
+    "platform": null,
+    "customer_name": "JWR",
+    "customer_phone": "09758213576\n09663269242",
+    "customer_address": "ကရင်ပြည်နယ် ဘားအံမြို့ အမှတ်5ရပ်ကွက် အောင်နန်း3လမ်း "
+  },
+  {
+    "id": "ord_c5bb39b7-c642-427e-9bae-9c573f1d0611",
+    "order_number": "ORD-0038",
+    "order_date": "2026-07-17T17:30:00.000Z",
+    "total": "58000.00",
+    "platform": null,
+    "customer_name": "JOE",
+    "customer_phone": "9760486670",
+    "customer_address": "မှော်ဘီ ကိုးလုံးကွင်းဘုန်းကြီးကျောင်းမှတ်တိုင် ဒေါ်တင်တင်ရီထမင်းဆိုင်ပါ"
+  },
+  {
+    "id": "ord_e9a060ea-78fa-4b69-ad40-228906cf759a",
+    "order_number": "ORD-0039",
+    "order_date": "2026-07-17T17:30:00.000Z",
+    "total": "56000.00",
+    "platform": null,
+    "customer_name": "Kurt",
+    "customer_phone": "9783444876",
+    "customer_address": "တောင်ဒဂုံ၅၆ရပ်ကွက် ကွမ်းယာဆိုင်မှတ်တိုင်"
+  },
+  {
+    "id": "ord_69d9e1cd-a66b-408c-b64f-8bad431d1427",
+    "order_number": "ORD-0040",
+    "order_date": "2026-07-17T17:30:00.000Z",
+    "total": "60800.00",
+    "platform": null,
+    "customer_name": "realrval67",
+    "customer_phone": "9693069715",
+    "customer_address": " Dawbon Yangon , mingalar thiri street , 148 , near War Soe bus stop"
+  },
+  {
+    "id": "ord_e34b05dc-81dc-42e1-8d3b-e12c95fd7963",
+    "order_number": "ORD-0041",
+    "order_date": "2026-07-19T17:30:00.000Z",
+    "total": "28550.00",
+    "platform": null,
+    "customer_name": "z",
+    "customer_phone": "9760176753",
+    "customer_address": "Bagoမြို့ "
+  },
+  {
+    "id": "ord_6099f14d-d862-4cac-b7d1-e6bb660630cf",
+    "order_number": "ORD-0042",
+    "order_date": "2026-07-19T17:30:00.000Z",
+    "total": "33250.00",
+    "platform": null,
+    "customer_name": "Device",
+    "customer_phone": "Ph 09897348968",
+    "customer_address": "ဘိုကလေးမြို့ တစ်ရပ်ကွက် သုံးဖြတ်လမ်း ငါးလုပ်ငန်းဘေး"
+  },
+  {
+    "id": "ord_08034700-bcc1-4d8a-9944-588f92a024a4",
+    "order_number": "ORD-0043",
+    "order_date": "2026-07-20T17:30:00.000Z",
+    "total": "153800.00",
+    "platform": null,
+    "customer_name": "Hee Hee",
+    "customer_phone": "9443233287",
+    "customer_address": "ပြည်တော်သာတိုးချဲ့(၆)လမ်း၊ပြည်တော်သာရပ်ကွက်၊လှည်းကူးမြို့၊ရန်ကုန်တိုင်း။"
+  },
+  {
+    "id": "ord_bca24abb-333a-4e70-89d9-7f092b76efd1",
+    "order_number": "ORD-0044",
+    "order_date": "2026-07-21T17:30:00.000Z",
+    "total": "27550.00",
+    "platform": null,
+    "customer_name": "Steven Rizzler",
+    "customer_phone": "95178028",
+    "customer_address": "တောင်ဥက္ကလာပ၊ ၁၃ ရပ်ကွက်၊ ကောလိယလမ်း 183(B)\n\nPhone Pyae Htet"
+  },
+  {
+    "id": "ord_72e06442-fb3d-4571-b1c0-e03024235841",
+    "order_number": "ORD-0045",
+    "order_date": "2026-07-21T17:30:00.000Z",
+    "total": "27550.00",
+    "platform": null,
+    "customer_name": "Joye",
+    "customer_phone": "9775314370",
+    "customer_address": "Htet wai yan \nMdy 78 38*39"
+  },
+  {
+    "id": "ord_deb917c5-c4a1-482d-ad38-78213536310a",
+    "order_number": "ORD-0046",
+    "order_date": "2026-07-23T17:30:00.000Z",
+    "total": "53200.00",
+    "platform": null,
+    "customer_name": "Phyo Eindra Hlaing",
+    "customer_phone": "9425873267",
+    "customer_address": "ဖြိုးအိန္ဒြာလှိုင် \nရွှေလင်းရောင်အိမ်သုတ်ဆေးရောင်းဝယ်ရေး၊ အမှတ် ၅၂၊ အမှတ် ၄ လမ်းမကြီး၊ ကန်သာယာလမ်းဆုံ ဇီးကုန်း၊ ရွှေပြည်သာမြဝတီဆိုင်"
+  },
+  {
+    "id": "ord_077660eb-a8af-40bc-bd58-a5b987ed1e11",
+    "order_number": "ORD-0047",
+    "order_date": "2026-07-23T17:30:00.000Z",
+    "total": "21850.00",
+    "platform": null,
+    "customer_name": "ryzeven",
+    "customer_phone": "9450488882",
+    "customer_address": "38 လမ်း 72A Mdy"
+  },
+  {
+    "id": "ord_afc39f62-d287-494e-8d66-c98bcba8c965",
+    "order_number": "ORD-0048",
+    "order_date": "2026-07-24T17:30:00.000Z",
+    "total": "60800.00",
+    "platform": null,
+    "customer_name": "Enigmatic Person",
+    "customer_phone": "9694307103",
+    "customer_address": "သင်္ကန်းကျွန်း၊သုဝဏ၊ စကားဝါလမ်း၊ တိုက်အမှတ် 73"
+  },
+  {
+    "id": "ord_c6eb1d6e-0d89-44fe-a08a-28382efb5644",
+    "order_number": "ORD-0049",
+    "order_date": "2026-07-24T17:30:00.000Z",
+    "total": "60800.00",
+    "platform": null,
+    "customer_name": "Win Khing",
+    "customer_phone": "9799511903",
+    "customer_address": "အမှတ်269 ဝေပုလ္လ 6လမ်း ဃ/ရပ်ကွက် မြောက်ဥက္ကလာ"
+  },
+  {
+    "id": "ord_e0827039-966e-480f-89db-5d59891b5bf9",
+    "order_number": "ORD-0050",
+    "order_date": "2026-07-25T17:30:00.000Z",
+    "total": "52250.00",
+    "platform": null,
+    "customer_name": "Yann",
+    "customer_phone": "9759761795",
+    "customer_address": "ကညုံရပ်\nထားဝယ်မြို့"
+  },
+  {
+    "id": "ord_519d7809-8518-414d-8d0a-d7373c806b90",
+    "order_number": "ORD-0051",
+    "order_date": "2026-07-25T17:30:00.000Z",
+    "total": "122000.00",
+    "platform": null,
+    "customer_name": "Shwe Yi Thit",
+    "customer_phone": "09 785507173",
+    "customer_address": "အမှတ်၈၂၊ ညောင်နှစ်ပင်လမ်း၊မှော်ဘီမြို့။Shwe Yi ."
+  },
+  {
+    "id": "ord_20135a93-5cc5-4c53-bd19-58e93fc1a4f2",
+    "order_number": "ORD-0052",
+    "order_date": "2026-07-27T17:30:00.000Z",
+    "total": "28000.00",
+    "platform": null,
+    "customer_name": "Mg Kimchi",
+    "customer_phone": "9401631570",
+    "customer_address": "Dora\nAddress- ပြည်မြို့၊မင်ဂလာဦးရပ်ကွတ်၊မေတ္တာလမ်း၊"
+  },
+  {
+    "id": "ord_12fbed95-09c9-49d7-a445-73eaf06d252b",
+    "order_number": "ORD-0053",
+    "order_date": "2026-07-27T17:30:00.000Z",
+    "total": "30000.00",
+    "platform": null,
+    "customer_name": "B",
+    "customer_phone": "9796619255",
+    "customer_address": "Kyaik wine pagoda road no 876 Mayangone township Yamin photostudio \nBhong Moe Swe"
+  },
+  {
+    "id": "ord_b158663e-1e4b-4b57-a5b6-d904426f7c20",
+    "order_number": "ORD-0054",
+    "order_date": "2026-07-28T17:30:00.000Z",
+    "total": "43000.00",
+    "platform": null,
+    "customer_name": "Yoon Nadi Maung",
+    "customer_phone": "9790427366",
+    "customer_address": "Mdy 53 102 103"
+  },
+  {
+    "id": "ord_ff97ac04-9a00-4fb6-9ef0-75c203ccc77f",
+    "order_number": "ORD-0055",
+    "order_date": "2026-07-28T17:30:00.000Z",
+    "total": "60000.00",
+    "platform": null,
+    "customer_name": "Cookie cookie",
+    "customer_phone": "9969317156",
+    "customer_address": "ကုန်သွယ်ရေးဝင်း \nသီရိရတနာလမ်းသွယ် \nမဏိုင်လမ်း ဒေါပံု "
+  },
+  {
+    "id": "ord_dcaab173-e0ad-4aac-b501-b0c808ebccf9",
+    "order_number": "ORD-0056",
+    "order_date": "2026-07-29T17:30:00.000Z",
+    "total": "26000.00",
+    "platform": null,
+    "customer_name": "Phia",
+    "customer_phone": "9894047407",
+    "customer_address": "No.13, Eain Da Ni Lar Street, Kyik ka San Ward, Bahan Township"
+  },
+  {
+    "id": "ord_d12ce0b4-7915-4e4a-8d5a-214aebcc3a97",
+    "order_number": "ORD-0057",
+    "order_date": "2026-07-29T17:30:00.000Z",
+    "total": "70000.00",
+    "platform": null,
+    "customer_name": "Maynuang Chan",
+    "customer_phone": "9968030522",
+    "customer_address": "4th floor စန္ဒာမြိုင်ကွန်ဒို လှည်းတန်းစိန်ဂေဟာအနီး \nကမာရွတ်မြို့နယ်"
+  },
+  {
+    "id": "ord_37d2fd14-763f-430f-94d4-4f5e25e6d79f",
+    "order_number": "ORD-0058",
+    "order_date": "2026-07-29T17:30:00.000Z",
+    "total": "32000.00",
+    "platform": null,
+    "customer_name": "Nolan_StarK",
+    "customer_phone": "9760910028",
+    "customer_address": "ကူမဲမြို့ အမှတ်၄ ရွာသစ်ကုန်းရပ်ကွတ်\n"
+  },
+  {
+    "id": "ord_efc4bfb4-32c6-4e70-b021-21ba74addf99",
+    "order_number": "ORD-0059",
+    "order_date": "2026-07-30T17:30:00.000Z",
+    "total": "25000.00",
+    "platform": null,
+    "customer_name": "H.",
+    "customer_phone": "9981961797",
+    "customer_address": "no2 thirimon plaza 9th st myg Ygn"
+  },
+  {
+    "id": "ord_c8638333-bafb-48a5-b9dd-1852c3178e27",
+    "order_number": "ORD-0060",
+    "order_date": "2026-07-30T17:30:00.000Z",
+    "total": "35000.00",
+    "platform": null,
+    "customer_name": "Satoru can't live without zin\"",
+    "customer_phone": "9773800310",
+    "customer_address": "အိန္ဒြာမှတ်တိုင်၊ ဋ ရပ်ကွက်၊ သုဓမ္မာလမ်း ၊ မိုက်တီးဘီယာဆိုင်နှစ်အိမ်ကျော်၊ မြောက်ဥက္ကလာ။\nပန်းအိနှင်းဆီ"
+  },
+  {
+    "id": "ord_c8e8a480-2e54-4956-bb82-4eea8da5ab1e",
+    "order_number": "ORD-0061",
+    "order_date": "2026-07-30T17:30:00.000Z",
+    "total": "32000.00",
+    "platform": null,
+    "customer_name": "Trafalgar",
+    "customer_phone": "9696013559",
+    "customer_address": "ဧရာဝတီတိုင်း ဇလွန်မြို့ ရွှေစွမ်းအားဆိုင်ကယ်ဆိုင်"
+  },
+  {
+    "id": "ord_115820da-ccf9-4d39-946a-ed08b7d3e8ed",
+    "order_number": "ORD-0062",
+    "order_date": "2026-07-31T17:30:00.000Z",
+    "total": "138000.00",
+    "platform": null,
+    "customer_name": "Ar Buu",
+    "customer_phone": "9456581815, 09786639511",
+    "customer_address": "အိမ်နံပါတ် 258 (က) အင်းစိန်မြို့သစ် ဂရပ်ကွက် ပိတောက်လမ်း"
+  },
+  {
+    "id": "ord_ac43ecee-1bf0-418b-b39f-b55d49d24915",
+    "order_number": "ORD-0063",
+    "order_date": "2026-08-01T17:30:00.000Z",
+    "total": "35000.00",
+    "platform": null,
+    "customer_name": "chuchuchumimi",
+    "customer_phone": "9651507213",
+    "customer_address": "ရေကြောင်းတက္ကသိုလ်၊သန်လျင်"
+  },
+  {
+    "id": "ord_dc164d85-f309-4d50-9990-9ede7aa8263e",
+    "order_number": "ORD-0064",
+    "order_date": "2026-08-01T17:30:00.000Z",
+    "total": "251000.00",
+    "platform": null,
+    "customer_name": "Gaelle Sui Hnem Iang",
+    "customer_phone": "9251522371",
+    "customer_address": "ချင်းပြည်နယ် ဟားခါးမြို့\nဆေးရုံနီး ကြွယ်ကြွယ် ဆေးဆိုင်"
+  },
+  {
+    "id": "ord_fbabad0e-af59-4260-a4f4-4d94566116d6",
+    "order_number": "ORD-0065",
+    "order_date": "2026-08-01T17:30:00.000Z",
+    "total": "35000.00",
+    "platform": null,
+    "customer_name": "Ton",
+    "customer_phone": "9650610304",
+    "customer_address": "72 upper Mandalay street mingalar taung nyunt "
+  },
+  {
+    "id": "ord_e092962a-7428-4bac-aa16-1217b0044992",
+    "order_number": "ORD-0066",
+    "order_date": "2026-08-01T17:30:00.000Z",
+    "total": "74000.00",
+    "platform": null,
+    "customer_name": "Miking",
+    "customer_phone": "9668407776",
+    "customer_address": "ကရင်ပြည်နယ် လှိုင်းဘွဲ့မြို့"
+  },
+  {
+    "id": "ord_d4ea3c2b-d618-4fc4-8eb3-b8a4bd2fccf9",
+    "order_number": "ORD-0067",
+    "order_date": "2026-08-01T17:30:00.000Z",
+    "total": "25000.00",
+    "platform": null,
+    "customer_name": "Thin Thiri Htet",
+    "customer_phone": "09750000749, 095650279",
+    "customer_address": "Mingalar taungnyut, Myanmar Gonyi road, Shwe Mya yar housing 2"
+  },
+  {
+    "id": "ord_84aebf0f-7848-4d51-958f-660965fd0066",
+    "order_number": "ORD-0068",
+    "order_date": "2026-08-01T17:30:00.000Z",
+    "total": "35000.00",
+    "platform": null,
+    "customer_name": "Ur__Fav__Milo🧃",
+    "customer_phone": "NO-PHONE-68",
+    "customer_address": "ကျိုက်က္ကဆံရက်ကွက် ပုလဲလမ်း No 34"
+  },
+  {
+    "id": "ord_8ea1ebe8-c4a8-441f-8bb1-256b0349d051",
+    "order_number": "ORD-0069",
+    "order_date": "2026-08-02T17:30:00.000Z",
+    "total": "46000.00",
+    "platform": null,
+    "customer_name": "hazel",
+    "customer_phone": "95019708",
+    "customer_address": "ရန်ကုန် လှိုင် ၅ရပ်ကွက် စကားဝါလမ်း စကားဝါမြိုင် condo"
+  },
+  {
+    "id": "ord_2eb55050-3a7f-4cc4-8ce6-4c5b1296e1ff",
+    "order_number": "ORD-0070",
+    "order_date": "2026-08-02T17:30:00.000Z",
+    "total": "68000.00",
+    "platform": null,
+    "customer_name": "Jue Jue",
+    "customer_phone": "9770211414",
+    "customer_address": "လှိုင်သာယာအနောက်ပိုင်းနည်းပညာတက္ကသိုလ်"
+  },
+  {
+    "id": "ord_16ef11fa-7e5b-4874-9f6d-b62e4fe829f4",
+    "order_number": "ORD-0091",
+    "order_date": "2026-08-02T17:30:00.000Z",
+    "total": "67000.00",
+    "platform": null,
+    "customer_name": "Nandar Hnin",
+    "customer_phone": "9695086799",
+    "customer_address": "ယမုံနာ2ရပ်ကွက် ​ဒေါပုံ စံပြ3လမ်းထိပ်"
+  },
+  {
+    "id": "ord_83dc585c-8b65-4cc8-8660-f51b2c3389df",
+    "order_number": "ORD-0071",
+    "order_date": "2026-08-03T17:30:00.000Z",
+    "total": "35000.00",
+    "platform": null,
+    "customer_name": "Ei❤️‍🔥",
+    "customer_phone": "09-689391267",
+    "customer_address": "မြဝတီမြို့ \nရွှေကုက္ကိုမြိုင်- ရပ်ကွက်၂"
+  },
+  {
+    "id": "ord_8e6ed305-2868-4c91-a0bd-1dcc5e8c8f69",
+    "order_number": "ORD-0072",
+    "order_date": "2026-08-04T17:30:00.000Z",
+    "total": "76000.00",
+    "platform": null,
+    "customer_name": "Nyi Min Htet",
+    "customer_phone": "9677581599",
+    "customer_address": "မော်လမြိုင်မြို့ မြိုင်သာယာရပ်ကွက်"
+  },
+  {
+    "id": "ord_fccd9911-a81c-457c-9735-c2e551eb0eb6",
+    "order_number": "ORD-0010",
+    "order_date": "2026-08-05T17:30:00.000Z",
+    "total": "25000.00",
+    "platform": null,
+    "customer_name": "Khet Khet",
+    "customer_phone": "9970554633",
+    "customer_address": "Home Address - ကျောင်းကုန်း1လမ်း၊ သံလမ်း၊လှိုင်မြို့နယ်၊ရန်ကုန်။\nOffice Address-No 69/70၊ ပြင်စည်မင်းသားကြီးလမ်း၊ လှိုင်သာယာစက်မှုဇုံ 4၊ ရန်ကုန်။"
+  },
+  {
+    "id": "ord_b2f6db7b-66ed-4b45-a6da-ffdbeb90f29c",
+    "order_number": "ORD-0073",
+    "order_date": "2026-08-06T17:30:00.000Z",
+    "total": "37000.00",
+    "platform": null,
+    "customer_name": "Mouse",
+    "customer_phone": "9943661416",
+    "customer_address": "ရန်ကုန်မြို့တော်ဝင်ပလာဇာနားကမင်ဂလာဈေးမှတ်တိုင်ဃောသကလမ်းသာယာကုန်းရပ်ကွက်ရေတွင်းကုန်းကျောင်းတိုက်ရှေ့"
+  },
+  {
+    "id": "ord_1f1c797e-520d-48f1-986e-1d66bf8ae40e",
+    "order_number": "ORD-0074",
+    "order_date": "2026-08-07T17:30:00.000Z",
+    "total": "32000.00",
+    "platform": null,
+    "customer_name": "loon",
+    "customer_phone": "9756692942",
+    "customer_address": "96 /A . ဇေယျသုခလမ်း။ 2 ရပ်ကွက်။သမိုင်းမုဒိသာအိမ်ယာအနီး။ မရမ်းကုန်းမြို့နယ်။ရန်ကုန်။\nloon poe"
+  },
+  {
+    "id": "ord_d9eaaa87-fd6b-4107-a5ad-bb8c6591e3ce",
+    "order_number": "ORD-0075",
+    "order_date": "2026-08-07T17:30:00.000Z",
+    "total": "98000.00",
+    "platform": null,
+    "customer_name": "KuaunGSatNaing(ကောင်းဆက်နိုင်)",
+    "customer_phone": "09-978695206",
+    "customer_address": "ရုံးတွင်သာလာယူပါ့မဉ် ဖုန်းသာဆက်ပေးပါရန်"
+  },
+  {
+    "id": "ord_ef40e19c-be32-497e-9be3-fa44ea6d8a73",
+    "order_number": "ORD-0076",
+    "order_date": "2026-08-08T17:30:00.000Z",
+    "total": "25000.00",
+    "platform": null,
+    "customer_name": "luslus",
+    "customer_phone": "9250684315",
+    "customer_address": "Aye Nyein Aung ရန်ကုန် ၊ တောင်ဥက္ကလာပ၊ ၉ ရပ်ကွက်၊ သူရ ၁ လမ်း၊ အိမ်အမှတ် ၈၄"
+  },
+  {
+    "id": "ord_f7e67195-2fa3-41f0-bd0a-2bad214357bd",
+    "order_number": "ORD-0077",
+    "order_date": "2026-08-08T17:30:00.000Z",
+    "total": "27000.00",
+    "platform": null,
+    "customer_name": "Johnny",
+    "customer_phone": "09778659850 ,09797909967",
+    "customer_address": "83st 20x21st ပြင်သစ်ဝင်း အောင်မြေသာစံ မန္တလေး "
+  },
+  {
+    "id": "ord_f1868a70-5f85-46b3-b886-f0ce34225a50",
+    "order_number": "ORD-0078",
+    "order_date": "2026-09-01T17:30:00.000Z",
+    "total": "85000.00",
+    "platform": null,
+    "customer_name": "Vincent Htoo",
+    "customer_phone": "09961922364, 09782850730",
+    "customer_address": "Mandalay 64 35A Leapmotor Carshowroom"
+  },
+  {
+    "id": "ord_5dfeee9f-9449-47b4-b53a-7360226e78e8",
+    "order_number": "ORD-0079",
+    "order_date": "2026-09-01T17:30:00.000Z",
+    "total": "64000.00",
+    "platform": null,
+    "customer_name": "Customer 79",
+    "customer_phone": "9969875651",
+    "customer_address": "Mdy စက်မှု၁ လမ်း 60 f 131 132 ကြား"
+  },
+  {
+    "id": "ord_e45c41eb-2076-4844-9580-35283acc4a69",
+    "order_number": "ORD-0080",
+    "order_date": "2026-09-01T17:30:00.000Z",
+    "total": "133000.00",
+    "platform": null,
+    "customer_name": "Nanthin Zinmar Maung",
+    "customer_phone": "9252133271",
+    "customer_address": "Nan Thin \nရန်ကုန်ပြည်သူ့ဆေးရုံကြီး လသာမြို့  အမျိုးသားသွေးဌာနအနီး ဒမ်ဒမ် သွားတိုက်ဆေး အရှေ့ပေါက်"
+  },
+  {
+    "id": "ord_c09dfb04-bdf4-416d-925a-23b8e85a8909",
+    "order_number": "ORD-0081",
+    "order_date": "2026-09-03T17:30:00.000Z",
+    "total": "41000.00",
+    "platform": null,
+    "customer_name": "Chill_with_WY",
+    "customer_phone": "09770086222",
+    "customer_address": "ဧရာ၀တီတိုင်: မြန်​အောင်ခရိုင် အင်ပင်မြို့\nဧရာသစ္စာကားဂိတ်ပို့​ပေးပါဗျ"
+  },
+  {
+    "id": "ord_9dd464b9-6f62-4c39-b6cb-41c4c754cf0f",
+    "order_number": "ORD-0082",
+    "order_date": "2026-09-05T17:30:00.000Z",
+    "total": "46000.00",
+    "platform": null,
+    "customer_name": "kairo",
+    "customer_phone": "9765114978",
+    "customer_address": "Kyaw Bhone Thant သမိုင်း ရွှေထီးအိမ်ရာ ( ၁)/ ဈေးဘူတာမှတ်တိုင် / မရမ်းကုန်းမြိုနယ် / ရန်ကုန်"
+  },
+  {
+    "id": "ord_1d131a4b-18a7-47c8-8052-c90ebecee887",
+    "order_number": "ORD-0083",
+    "order_date": "2026-09-05T17:30:00.000Z",
+    "total": "52000.00",
+    "platform": null,
+    "customer_name": "Zwel Marn Htet",
+    "customer_phone": "9771429715",
+    "customer_address": "ပြည်မြို့ မြို့သစ် လေးလမ်း"
+  },
+  {
+    "id": "ord_3cfa8788-2e2d-4177-8613-0727400bcfea",
+    "order_number": "ORD-0084",
+    "order_date": "2026-09-08T17:30:00.000Z",
+    "total": "94000.00",
+    "platform": null,
+    "customer_name": "Elvia",
+    "customer_phone": "9751975799",
+    "customer_address": "No1271 min gun kyaung road insein bo kone Phoo Pyae Kyaw"
+  },
+  {
+    "id": "ord_fc708c67-5916-4a52-a416-93ea44b1dc60",
+    "order_number": "ORD-0085",
+    "order_date": "2026-09-09T17:30:00.000Z",
+    "total": "337000.00",
+    "platform": null,
+    "customer_name": "Gaelle Sui Hnem Iang",
+    "customer_phone": "9251522371",
+    "customer_address": "ချင်းပြည်နယ် ဟားခါးမြို့\nဆေးရုံနီး ကြွယ်ကြွယ် ဆေးဆိုင်"
+  },
+  {
+    "id": "ord_b21a51c1-f168-4a48-80f3-ed0ea20bcb15",
+    "order_number": "ORD-0086",
+    "order_date": "2026-09-09T17:30:00.000Z",
+    "total": "70000.00",
+    "platform": null,
+    "customer_name": "Ar Buu",
+    "customer_phone": "9456581815, 09786639511",
+    "customer_address": "အိမ်နံပါတ် 258 (က) အင်းစိန်မြို့သစ် ဂရပ်ကွက် ပိတောက်လမ်း"
+  },
+  {
+    "id": "ord_c492fc53-43eb-453d-8064-2e0595aef64f",
+    "order_number": "ORD-0087",
+    "order_date": "2026-09-10T17:30:00.000Z",
+    "total": "65000.00",
+    "platform": null,
+    "customer_name": "AV",
+    "customer_phone": "9756014230",
+    "customer_address": "မရမ်းကုန်းမြို့နယ်၊အလယ်ဗဟိုလမ်း၊ခဝဲခြံမျက်မမြင်ကျောင်းအနီး၊ဦးဘအိုလမ်းသွယ်၊လမ်းထိပ်မှာ L ထွန်း beauty salon ရှိပါတယ်ဗျအဲ့နားရောက်ရင်ဖုန်းဆက်လို့ရပါတယ်ဗျ"
+  },
+  {
+    "id": "ord_70c2f170-c0f7-4d8e-a7b2-61a3f2c34758",
+    "order_number": "ORD-0088",
+    "order_date": "2026-09-10T17:30:00.000Z",
+    "total": "37000.00",
+    "platform": null,
+    "customer_name": "Justgowitlt",
+    "customer_phone": "9676720023",
+    "customer_address": "ဖြိုးကြွယ်ဦး\nဆေးတက္ကသိုလ်(၂) ရန်ကုန်၊ဥက္ကလာဆောင်\nရန်ကုန်တိုင်း၊မြောက်ဥက္ကလာပမြို့နယ်\n"
+  },
+  {
+    "id": "ord_1bf29e19-b7ae-490c-8120-9cfd49b25691",
+    "order_number": "ORD-0089",
+    "order_date": "2026-09-11T17:30:00.000Z",
+    "total": "103000.00",
+    "platform": null,
+    "customer_name": "Noel",
+    "customer_phone": "943114584",
+    "customer_address": "နေပြည်တော် တပ်ကုန်း အထက (၁)"
+  },
+  {
+    "id": "ord_6610bdee-5e3d-460b-bd13-afeae015113e",
+    "order_number": "ORD-0090",
+    "order_date": "2026-09-12T17:30:00.000Z",
+    "total": "35000.00",
+    "platform": null,
+    "customer_name": "Noel",
+    "customer_phone": "943114584",
+    "customer_address": "နေပြည်တော် တပ်ကုန်း အထက (၁)"
+  },
+  {
+    "id": "ord_b7bf4983-4d8e-4d57-8541-0fcb3ef89954",
+    "order_number": "ORD-0092",
+    "order_date": "2026-09-15T17:30:00.000Z",
+    "total": "156000.00",
+    "platform": null,
+    "customer_name": "Bone\"",
+    "customer_phone": "9695437110",
+    "customer_address": "မန်းလေးတိုင်း သဲတောမြို့အမှတ်၃ သဲေတာဘူတာရုံအနီး ရွှေပုပ္ပါးလက်ဖက်ရည်ဆိုင်"
+  },
+  {
+    "id": "ord_a9c6ef42-b62a-4f8c-9fd4-96ecae2639db",
+    "order_number": "ORD-0093",
+    "order_date": "2026-09-15T17:30:00.000Z",
+    "total": "32000.00",
+    "platform": null,
+    "customer_name": "Vsksjnank",
+    "customer_phone": "9886993610",
+    "customer_address": "ကိုဇွဲ ပြည်မြို့ ကနောင်မင်းသားကြီးလမ်း Brother လျှပ်စစ်ပစ္စည်းဆ်ိုင်ရှေ့"
+  },
+  {
+    "id": "ord_e2fdb045-047b-41db-9d91-16d7425b35de",
+    "order_number": "ORD-0094",
+    "order_date": "2026-09-17T17:30:00.000Z",
+    "total": "33000.00",
+    "platform": null,
+    "customer_name": "Win",
+    "customer_phone": "952847266\n782771631",
+    "customer_address": "ရန်ကုန် ဗိုလ်တထောင်မြို့ မဟာဗန္ဓူလလမ်းအလယ်ဘလောက်48လမ်း urban asi center ရှေ့ပါ\nWai mar linn \n"
+  },
+  {
+    "id": "ord_a73d5fab-1efc-4603-9a69-a94b2926f7a9",
+    "order_number": "ORD-0095",
+    "order_date": "2026-09-19T17:30:00.000Z",
+    "total": "66000.00",
+    "platform": null,
+    "customer_name": "Enigmatic Person",
+    "customer_phone": "9694307103",
+    "customer_address": "သင်္ကန်းကျွန်း၊သုဝဏ၊ စကားဝါလမ်း၊ တိုက်အမှတ် 73"
+  },
+  {
+    "id": "ord_faa3ef2c-ec85-4483-b277-8e8598d439e6",
+    "order_number": "ORD-0096",
+    "order_date": "2026-09-19T17:30:00.000Z",
+    "total": "295800.00",
+    "platform": null,
+    "customer_name": "Gaelle Sui Hnem Iang",
+    "customer_phone": "9251522371",
+    "customer_address": "ချင်းပြည်နယ် ဟားခါးမြို့\nဆေးရုံနီး ကြွယ်ကြွယ် ဆေးဆိုင်"
+  },
+  {
+    "id": "order_d997b8122f9a",
+    "order_number": "ORD-0098",
+    "order_date": "2026-09-27T17:30:00.000Z",
+    "total": "60000.00",
+    "platform": null,
+    "customer_name": "May Thu Paing",
+    "customer_phone": "09762973440",
+    "customer_address": "ကမာရွတ်မြို့နယ် လှည်းတန်း ပန်းခြံလမ်း တိုက်နံပတ်17 ကျောင်းရှေ့မှတ်တိုင်အနီး"
+  },
+  {
+    "id": "order_ea91a86635a5",
+    "order_number": "ORD-0099",
+    "order_date": "2026-09-27T17:30:00.000Z",
+    "total": "70000.00",
+    "platform": null,
+    "customer_name": "Nandar Htwe",
+    "customer_phone": "09259563298",
+    "customer_address": "ချမ်းအေးသာစံမြို့နယ်၊၅၅လမ်း၂၇၊၂၈ကြား"
+  },
+  {
+    "id": "order_ebd84d2779f4",
+    "order_number": "ORD-0100",
+    "order_date": "2026-09-28T17:30:00.000Z",
+    "total": "36100.00",
+    "platform": null,
+    "customer_name": "Wai",
+    "customer_phone": "952847266, 782771631",
+    "customer_address": "ရန်ကုန် ဗိုလ်တထောင်မြို့ မဟာဗန္ဓူလလမ်းအလယ်ဘလောက်48လမ်း urban asi center ရှေ့"
+  },
+  {
+    "id": "order_82523cf61d82",
+    "order_number": "ORD-0101",
+    "order_date": "2026-09-28T17:30:00.000Z",
+    "total": "120000.00",
+    "platform": null,
+    "customer_name": "✭",
+    "customer_phone": "09260204735",
+    "customer_address": "အင်းစိန် မာဃဘုန်းကြီးကျောင်းလမ်းထဲက ခရစ်ယာန်ကျောင်း"
+  },
+  {
+    "id": "order_28f81dbe23cc",
+    "order_number": "ORD-0097",
+    "order_date": "2026-09-29T17:30:00.000Z",
+    "total": "638000.00",
+    "platform": null,
+    "customer_name": "Gaelle Sui Hnem Iang",
+    "customer_phone": "9251522371",
+    "customer_address": "ချင်းပြည်နယ် ဟားခါးမြို့\nဆေးရုံနီး ကြွယ်ကြွယ် ဆေးဆိုင်"
+  },
+  {
+    "id": "order_c2403b47af3d",
+    "order_number": "ORD-0102",
+    "order_date": "2026-10-03T17:30:00.000Z",
+    "total": "35500.00",
+    "platform": null,
+    "customer_name": "Ton",
+    "customer_phone": "9650610304",
+    "customer_address": "72 upper Mandalay street mingalar taung nyunt "
+  },
+  {
+    "id": "order_ae81785e28f7",
+    "order_number": "ORD-0103",
+    "order_date": "2026-10-04T17:30:00.000Z",
+    "total": "66000.00",
+    "platform": null,
+    "customer_name": "Myo Thiha",
+    "customer_phone": "09251241151",
+    "customer_address": "FG 14 မိုးဦးဝါဆိုလမ်း FMI city လှိုင်သာယာ"
+  },
+  {
+    "id": "order_39919606e879",
+    "order_number": "ORD-0104",
+    "order_date": "2026-10-04T17:30:00.000Z",
+    "total": "37000.00",
+    "platform": null,
+    "customer_name": "Hee Hee",
+    "customer_phone": "9443233287",
+    "customer_address": "ပြည်တော်သာတိုးချဲ့(၆)လမ်း၊ပြည်တော်သာရပ်ကွက်၊လှည်းကူးမြို့၊ရန်ကုန်တိုင်း။"
+  },
+  {
+    "id": "ord_3b981a0e-8062-4bea-9ea4-42adb268be02",
+    "order_number": "ORD-0011",
+    "order_date": "2026-10-05T17:30:00.000Z",
+    "total": "29000.00",
+    "platform": null,
+    "customer_name": "Customer 11",
+    "customer_phone": "9256503071",
+    "customer_address": "အလုံမြို့နယ်၊ မနော်ဟယ်ရီရိပ်သာ F404၊ ဗဟိုလမ်း "
+  },
+  {
+    "id": "order_139e2dd4106b",
+    "order_number": "ORD-0105",
+    "order_date": "2026-10-06T17:30:00.000Z",
+    "total": "38000.00",
+    "platform": null,
+    "customer_name": "Miking",
+    "customer_phone": "9668407776",
+    "customer_address": "ကရင်ပြည်နယ် လှိုင်းဘွဲ့မြို့"
+  },
+  {
+    "id": "order_3a9c60483d3f",
+    "order_number": "ORD-0106",
+    "order_date": "2026-10-09T17:30:00.000Z",
+    "total": "117000.00",
+    "platform": null,
+    "customer_name": "Gaelle Sui Hnem Iang",
+    "customer_phone": "9251522371",
+    "customer_address": "ချင်းပြည်နယ် ဟားခါးမြို့\nဆေးရုံနီး ကြွယ်ကြွယ် ဆေးဆိုင်"
+  },
+  {
+    "id": "order_de7dd9901a1a",
+    "order_number": "ORD-0107",
+    "order_date": "2026-10-10T17:30:00.000Z",
+    "total": "83000.00",
+    "platform": null,
+    "customer_name": "Cuty💛♏(Scropio)🦂",
+    "customer_phone": "09952800372",
+    "customer_address": "အမှတ် 1223 /ခ မင်းတပ်လမ်း (၇) ရပ်ကွက် အရှေ့ဒဂုံ ရန်ကုန်မြို့"
+  },
+  {
+    "id": "order_9e9125f28f0f",
+    "order_number": "ORD-0108",
+    "order_date": "2026-10-24T17:30:00.000Z",
+    "total": "60000.00",
+    "platform": null,
+    "customer_name": "Han Nah",
+    "customer_phone": "09752801469",
+    "customer_address": "အိမ်အမှတ်578,ရွှေကံကော်4လမ်း 55ရပ်ကွက် တောင်ဒဂုံ"
+  },
+  {
+    "id": "order_d08e31cea683",
+    "order_number": "ORD-0109",
+    "order_date": "2026-10-28T17:30:00.000Z",
+    "total": "90000.00",
+    "platform": null,
+    "customer_name": "Sanira",
+    "customer_phone": "09 250 852 959",
+    "customer_address": "အမှတ်၃၅၊၁၄၁လမ်း၊ တာမွေ မြို့နယ်၊ ၄လွှာ"
+  },
+  {
+    "id": "order_783f1e083a09",
+    "order_number": "ORD-0110",
+    "order_date": "2026-10-28T17:30:00.000Z",
+    "total": "36000.00",
+    "platform": null,
+    "customer_name": "Kay Meiko",
+    "customer_phone": "09428366978",
+    "customer_address": "သွားဆေးတက္ကသိုလ် သင်္ကန်းကျွန်းမြို့နယ် ရန်ကုန်"
+  },
+  {
+    "id": "order_2dfb852f6ca4",
+    "order_number": "ORD-0111",
+    "order_date": "2026-10-29T17:30:00.000Z",
+    "total": "125000.00",
+    "platform": null,
+    "customer_name": "Shine",
+    "customer_phone": "09783271561",
+    "customer_address": "ရန်ကုန် ဒေါပုံမြို့နယ် ပုသိမ်မြေ၅လမ်း"
+  },
+  {
+    "id": "order_fd68f1540a59",
+    "order_number": "ORD-0112",
+    "order_date": "2026-10-31T17:30:00.000Z",
+    "total": "81000.00",
+    "platform": null,
+    "customer_name": "သော်ဇင်ရွန်းလဲ့",
+    "customer_phone": "09267689170",
+    "customer_address": "မိတ္ထီလာ  မြို့သစ် အောင်ဆန်း 3 နွားပွဲလမ်း\n"
+  },
+  {
+    "id": "order_a7641db1b2de",
+    "order_number": "ORD-0113",
+    "order_date": "2026-11-01T17:30:00.000Z",
+    "total": "73000.00",
+    "platform": null,
+    "customer_name": "CARLOZ",
+    "customer_phone": "09772187190",
+    "customer_address": "ရန်ကုန်တောင်ဥက္ကလာ11ရပ်ကွက်သီဟသူလမ်း"
+  },
+  {
+    "id": "order_0a895c37da34",
+    "order_number": "ORD-0114",
+    "order_date": "2026-11-04T17:30:00.000Z",
+    "total": "40000.00",
+    "platform": null,
+    "customer_name": "Dante",
+    "customer_phone": "09981183445",
+    "customer_address": "138A အနော်ရထာလမ်း ကြီးပွားရေး သင်္ဃန်းကျွန်း ဘိုး\"ကြီးနတ်စင်ဘေး"
+  },
+  {
+    "id": "order_0692827e6215",
+    "order_number": "ORD-0115",
+    "order_date": "2026-11-04T17:30:00.000Z",
+    "total": "73000.00",
+    "platform": null,
+    "customer_name": "Kai",
+    "customer_phone": "09775438056/09954810693",
+    "customer_address": "လှိုင်သာယာ စနေမ ၉ရပ်ကွက် ဘားအံလမ်း ၃၇၆(က)"
+  },
+  {
+    "id": "order_22ff02388914",
+    "order_number": "ORD-0116",
+    "order_date": "2026-11-06T17:30:00.000Z",
+    "total": "66000.00",
+    "platform": null,
+    "customer_name": "Aries Stella",
+    "customer_phone": "09772811811",
+    "customer_address": "40B,59-60,MDY"
+  },
+  {
+    "id": "order_2c94ef9237ef",
+    "order_number": "ORD-0117",
+    "order_date": "2026-11-12T17:30:00.000Z",
+    "total": "70000.00",
+    "platform": null,
+    "customer_name": "H",
+    "customer_phone": "09794294212",
+    "customer_address": "ရန်ကုန် လှိုင်သာယာ ရွှေချစ်ကြည်ရေးလမ်း ၂၆ ကြည်ဖြိုးဝေအဆောင် ၂  တန်ဘိုးနည်းဈေးနား\n\nအိမ့်ချစ်ဦးမေ"
+  },
+  {
+    "id": "order_a99431c3ed6b",
+    "order_number": "ORD-0118",
+    "order_date": "2026-11-15T17:30:00.000Z",
+    "total": "110000.00",
+    "platform": null,
+    "customer_name": "Aung Khant Min",
+    "customer_phone": "09977218555",
+    "customer_address": "ရန်ကုန် ပုဇွန်တောင် မြို့နယ် ပုဇွန်တောင်စျေးအနီး မြခွါညိုလမ်း အိမ်အမှတ် 27"
+  },
+  {
+    "id": "order_a69b484c8143",
+    "order_number": "ORD-0119",
+    "order_date": "2026-11-16T17:30:00.000Z",
+    "total": "113000.00",
+    "platform": null,
+    "customer_name": "Phu Mon",
+    "customer_phone": "09698040071",
+    "customer_address": "မိုင်းလီဗီနိုင်းစတစ်ကာ၊ ညောင်ရွှေမြို့၊ ရှမ်းပြည်နယ်တောင်ပိုင်း"
+  },
+  {
+    "id": "order_a710d6feed4f",
+    "order_number": "ORD-0120",
+    "order_date": "2026-11-17T17:30:00.000Z",
+    "total": "73500.00",
+    "platform": null,
+    "customer_name": "whoszek",
+    "customer_phone": "09954871129",
+    "customer_address": "စမ်းချောင်း မိုးမခလမ်း တိုက်နံပါတ် ၅၄"
+  },
+  {
+    "id": "order_106a58093610",
+    "order_number": "ORD-0121",
+    "order_date": "2026-11-17T17:30:00.000Z",
+    "total": "72200.00",
+    "platform": null,
+    "customer_name": "@hey.Enzo",
+    "customer_phone": "9753065830",
+    "customer_address": "ယုဇနဥယျာဉ်မြို့တော်ဒဂံုဆိပ်ကမ်း ပုဏမီလမ်းမရီး 69 guest house"
+  },
+  {
+    "id": "order_af9829216e02",
+    "order_number": "ORD-0122",
+    "order_date": "2026-11-19T17:30:00.000Z",
+    "total": "78500.00",
+    "platform": null,
+    "customer_name": "Yin Phyu",
+    "customer_phone": "NO-PHONE-2",
+    "customer_address": "My Home"
+  },
+  {
+    "id": "order_f1a8dba999c5",
+    "order_number": "ORD-0123",
+    "order_date": "2026-11-19T17:30:00.000Z",
+    "total": "66500.00",
+    "platform": null,
+    "customer_name": "Kay Zin",
+    "customer_phone": "09777717974",
+    "customer_address": "Chan Myae Yadanar\nမန္တလေးတိုင်းဒေသကြီး/ပျော်ဘွယ်မြို့/မြို့သစ်ရပ်ကွက်/နတ်မောက်လမ်း အောင်မြင့်မြတ်(ကား/ဆိုင်ကယ်ရေဆေးဆီလိုက်)"
+  },
+  {
+    "id": "order_65bf809fadc7",
+    "order_number": "ORD-0124",
+    "order_date": "2026-11-19T17:30:00.000Z",
+    "total": "148200.00",
+    "platform": null,
+    "customer_name": "𝙑𝘼𝙉 𝙍𝙀𝙓",
+    "customer_phone": "09798643063, 09975534828",
+    "customer_address": "Zin\nYuzana Plaza,\nဝင်ပေါက် (21),\nYangon"
+  },
+  {
+    "id": "order_103f264e2e75",
+    "order_number": "ORD-0125",
+    "order_date": "2026-11-19T17:30:00.000Z",
+    "total": "81700.00",
+    "platform": null,
+    "customer_name": "H",
+    "customer_phone": "09692850640",
+    "customer_address": "လှိုင်သာယာ ကျန်စစ်မင်းအိမ်ရာ တိုက် ၃၄ ၊အခန်း (၀၀၁)"
+  },
+  {
+    "id": "order_a12a66269b96",
+    "order_number": "ORD-0126",
+    "order_date": "2026-11-20T17:30:00.000Z",
+    "total": "82650.00",
+    "platform": null,
+    "customer_name": "T.n",
+    "customer_phone": "09780870467",
+    "customer_address": "ပဲခူးတိုင်းရွှေကျင်မြို့"
+  },
+  {
+    "id": "order_ca92c57d1843",
+    "order_number": "ORD-0127",
+    "order_date": "2026-11-20T17:30:00.000Z",
+    "total": "61750.00",
+    "platform": null,
+    "customer_name": "P'Ing please put the jacket on",
+    "customer_phone": "9780870467",
+    "customer_address": "\"Kay Zin Ye Htutt\nပြင်ဦးလွင် အနီးစခန်း သံမဏိစက်ရုံ\n\""
+  },
+  {
+    "id": "order_052ba9a3d450",
+    "order_number": "ORD-0128",
+    "order_date": "2026-11-20T17:30:00.000Z",
+    "total": "252700.00",
+    "platform": null,
+    "customer_name": "iufkidmd",
+    "customer_phone": "09444442428",
+    "customer_address": "No 28, Shwedagon Pagoda Road, Pabedan township, Yangon"
+  }
+]
